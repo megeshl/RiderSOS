@@ -1,0 +1,6 @@
+{
+  "name": "RiderSOS",
+  "description": "Automatic two-wheeler crash detection, simulated emergency dispatch, AI severity assessment, and trauma-capable hospital routing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
